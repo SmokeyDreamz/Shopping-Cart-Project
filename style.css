@@ -23,6 +23,7 @@ body {
   background-image: linear-gradient(rgba(6, 226, 189, 0.8), rgba(0, 66, 141, 0.8)), url("contollersgif.gif");
   background-size: cover;
   background-position: center;
+  background-attachment: fixed;
 }
 
 .hero-header {
